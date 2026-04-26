@@ -1,0 +1,204 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title {
+  color: var(--color-on-background);
+  font-size: 32px;
+}
+
+.subtitle {
+  color: var(--color-on-surface-variant);
+  font-family: var(--font-body);
+  font-size: 16px;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  background-color: var(--color-surface-container-lowest);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.02);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-on-surface);
+}
+
+.cardHeader h2 {
+  font-family: var(--font-headline);
+  font-size: 20px;
+}
+
+.cardHeader span {
+  color: var(--color-tertiary);
+}
+
+.insightItem {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--color-surface-variant);
+}
+
+.insightItem:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.insightHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.insightHeader h3 {
+  font-family: var(--font-label);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.dotError {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-error);
+}
+
+.dotSuccess {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #2e7d32;
+}
+
+.insightItem p {
+  color: var(--color-on-surface-variant);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.btnSecondary {
+  align-self: flex-start;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--color-outline-variant);
+  background-color: var(--color-surface-container-high);
+  color: var(--color-on-surface);
+  font-family: var(--font-label);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btnSecondary:hover {
+  background-color: var(--color-surface-variant);
+}
+
+.forecastContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.bigNumber {
+  font-family: var(--font-headline);
+  font-size: 48px;
+  color: var(--color-on-surface);
+}
+
+.trend {
+  color: #2e7d32;
+  font-family: var(--font-label);
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.chartPlaceholder {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 12px;
+  height: 120px;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.bar {
+  width: 40px;
+  background-color: var(--color-surface-variant);
+  border-radius: 4px 4px 0 0;
+}
+
+.activityList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.activityList li {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.activityIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-label);
+  font-weight: 600;
+}
+
+.activityDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.activityDetails strong {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--color-on-surface);
+}
+
+.activityDetails span {
+  font-family: var(--font-label);
+  font-size: 12px;
+  color: var(--color-on-surface-variant);
+}
